@@ -64,7 +64,7 @@
   "devDependencies": {
     "@anthropic-ai/mcpb": "^2.1.2",
     "@cyclonedx/cyclonedx-npm": "^7.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "ajv-formats-draft2019": "^1.6.1",
