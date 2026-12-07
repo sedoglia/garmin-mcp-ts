@@ -527,8 +527,8 @@
     {
       "type": "library",
       "name": "axios",
-      "version": "1.21.1",
-      "bom-ref": "garmin-mcp-ts@4.6.1|axios@1.21.1",
+      "version": "1.22.0",
+      "bom-ref": "garmin-mcp-ts@4.6.1|axios@1.22.0",
       "licenses": [
         {
           "license": {
@@ -537,15 +537,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/axios@1.21.1",
+      "purl": "pkg:npm/axios@1.22.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/axios/-/axios-1.21.1.tgz",
+          "url": "https://registry.npmjs.org/axios/-/axios-1.22.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e9e23943f638bbf526f5d0e5b11a2ae69636af19d44eff8be0fa4b8ad9db93f8b88dbdccc4b6790ac379221dc8cac6de4582b8a51f8feea7ccb0e425f5fc3015"
+              "content": "9556aca04d18bc8e9ea7b8e8d5d02cba407b955e953bbbaa419bf4df294873883b63655a9a79741629be1013e0a76e2050f82a6c35d100cbf29c05b828ad75f6"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3988,40 +3988,6 @@
     },
     {
       "type": "library",
-      "name": "proxy-from-env",
-      "version": "2.1.0",
-      "bom-ref": "garmin-mcp-ts@4.6.1|proxy-from-env@2.1.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/proxy-from-env@2.1.0",
-      "externalReferences": [
-        {
-          "url": "https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-2.1.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "709fa81d35b554011af1c26c96099466b73eb2344a8002a5dd9cac7baf8f577f2165efd5e99d784db0ae5dc6a7f45f60865cf842b16bd9cf764cd17cd949181c"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/proxy-from-env"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "pump",
       "version": "3.0.3",
       "bom-ref": "garmin-mcp-ts@4.6.1|pump@3.0.3",
@@ -5476,7 +5442,7 @@
       "ref": "garmin-mcp-ts@4.6.1",
       "dependsOn": [
         "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2",
-        "garmin-mcp-ts@4.6.1|axios@1.21.1",
+        "garmin-mcp-ts@4.6.1|axios@1.22.0",
         "garmin-mcp-ts@4.6.1|dotenv@18.0.10",
         "garmin-mcp-ts@4.6.1|garmin-connect@1.6.2",
         "garmin-mcp-ts@4.6.1|keytar@7.9.0"
@@ -5557,12 +5523,11 @@
       "ref": "garmin-mcp-ts@4.6.1|asynckit@0.4.0"
     },
     {
-      "ref": "garmin-mcp-ts@4.6.1|axios@1.21.1",
+      "ref": "garmin-mcp-ts@4.6.1|axios@1.22.0",
       "dependsOn": [
         "garmin-mcp-ts@4.6.1|follow-redirects@1.16.2",
         "garmin-mcp-ts@4.6.1|form-data@4.0.6",
-        "garmin-mcp-ts@4.6.1|https-proxy-agent@5.0.1",
-        "garmin-mcp-ts@4.6.1|proxy-from-env@2.1.0"
+        "garmin-mcp-ts@4.6.1|https-proxy-agent@5.0.1"
       ]
     },
     {
@@ -5852,7 +5817,7 @@
       "ref": "garmin-mcp-ts@4.6.1|garmin-connect@1.6.2",
       "dependsOn": [
         "garmin-mcp-ts@4.6.1|app-root-path@3.1.0",
-        "garmin-mcp-ts@4.6.1|axios@1.21.1",
+        "garmin-mcp-ts@4.6.1|axios@1.22.0",
         "garmin-mcp-ts@4.6.1|crypto@1.0.1",
         "garmin-mcp-ts@4.6.1|form-data@4.0.6",
         "garmin-mcp-ts@4.6.1|lodash@4.18.1",
@@ -6071,9 +6036,6 @@
         "garmin-mcp-ts@4.6.1|forwarded@0.2.0",
         "garmin-mcp-ts@4.6.1|ipaddr.js@1.9.1"
       ]
-    },
-    {
-      "ref": "garmin-mcp-ts@4.6.1|proxy-from-env@2.1.0"
     },
     {
       "ref": "garmin-mcp-ts@4.6.1|pump@3.0.3",
