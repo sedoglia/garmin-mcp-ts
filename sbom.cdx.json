@@ -9,7 +9,7 @@
         {
           "type": "application",
           "name": "npm",
-          "version": "11.19.1"
+          "version": "11.21.3"
         },
         {
           "type": "library",
@@ -183,8 +183,8 @@
       "type": "library",
       "name": "sdk",
       "group": "@modelcontextprotocol",
-      "version": "1.32.2",
-      "bom-ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2",
+      "version": "1.32.3",
+      "bom-ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3",
       "licenses": [
         {
           "license": {
@@ -193,15 +193,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2",
+      "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.32.3",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@modelcontextprotocol/sdk/-/sdk-1.32.2.tgz",
+          "url": "https://registry.npmjs.org/@modelcontextprotocol/sdk/-/sdk-1.32.3.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "496b15b47ff4bd42d2412b6867ac711f62b4f4b8bc7d7613302eb865ea2009da59dd74a2d5e08f381c95d4ea6e271b88dce7261e1a2c0d66328a2d3bb693ec2f"
+              "content": "4bab517874daf5147c598627a1f14f9cb1b89ea29601057a3aca38e7ae4744c68f7f4530c0c9df8ccd5233eef0c155a19e57974f1b9fd02d42e8202a52313dd3"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -218,7 +218,7 @@
           "type": "library",
           "name": "pkce-challenge",
           "version": "5.0.1",
-          "bom-ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2|pkce-challenge@5.0.1",
+          "bom-ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3|pkce-challenge@5.0.1",
           "licenses": [
             {
               "license": {
@@ -5441,7 +5441,7 @@
     {
       "ref": "garmin-mcp-ts@4.6.1",
       "dependsOn": [
-        "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2",
+        "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3",
         "garmin-mcp-ts@4.6.1|axios@1.22.0",
         "garmin-mcp-ts@4.6.1|dotenv@18.0.10",
         "garmin-mcp-ts@4.6.1|garmin-connect@1.6.2",
@@ -5455,10 +5455,10 @@
       ]
     },
     {
-      "ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2",
+      "ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3",
       "dependsOn": [
         "garmin-mcp-ts@4.6.1|@hono/node-server@2.1.8",
-        "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2|pkce-challenge@5.0.1",
+        "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3|pkce-challenge@5.0.1",
         "garmin-mcp-ts@4.6.1|ajv-formats@3.0.1",
         "garmin-mcp-ts@4.6.1|ajv@8.20.0",
         "garmin-mcp-ts@4.6.1|content-type@1.0.5",
@@ -5477,7 +5477,7 @@
       ]
     },
     {
-      "ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.2|pkce-challenge@5.0.1"
+      "ref": "garmin-mcp-ts@4.6.1|@modelcontextprotocol/sdk@1.32.3|pkce-challenge@5.0.1"
     },
     {
       "ref": "garmin-mcp-ts@4.6.1|accepts@2.0.0",
