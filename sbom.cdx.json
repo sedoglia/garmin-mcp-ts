@@ -2619,8 +2619,8 @@
     {
       "type": "library",
       "name": "hono",
-      "version": "4.13.18",
-      "bom-ref": "garmin-mcp-ts@4.6.1|hono@4.13.18",
+      "version": "5.0.6",
+      "bom-ref": "garmin-mcp-ts@4.6.1|hono@5.0.6",
       "licenses": [
         {
           "license": {
@@ -2629,15 +2629,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/hono@4.13.18",
+      "purl": "pkg:npm/hono@5.0.6",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/hono/-/hono-4.13.18.tgz",
+          "url": "https://registry.npmjs.org/hono/-/hono-5.0.6.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "1fdabf1355e2cda5acb49c545bcf357662f1123fadfd3ac61a7cb120d926e3eb0ad2a530b0cb45768d81588f55b377084b5f4c53a6fa8828a3a14a047f87f70c"
+              "content": "d666257a2e169985fbbe0ffe84dd4e93830b982d94eaab9004e1b8c417f0548b80ce67d631c91d17c37ba0da91359aec18b17b8ae84cbefc6debad207ff0b949"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5451,7 +5451,7 @@
     {
       "ref": "garmin-mcp-ts@4.6.1|@hono/node-server@2.1.8",
       "dependsOn": [
-        "garmin-mcp-ts@4.6.1|hono@4.13.18"
+        "garmin-mcp-ts@4.6.1|hono@5.0.6"
       ]
     },
     {
@@ -5468,7 +5468,7 @@
         "garmin-mcp-ts@4.6.1|eventsource@3.0.7",
         "garmin-mcp-ts@4.6.1|express-rate-limit@8.7.0",
         "garmin-mcp-ts@4.6.1|express@5.2.1",
-        "garmin-mcp-ts@4.6.1|hono@4.13.18",
+        "garmin-mcp-ts@4.6.1|hono@5.0.6",
         "garmin-mcp-ts@4.6.1|jose@6.1.3",
         "garmin-mcp-ts@4.6.1|json-schema-typed@8.0.2",
         "garmin-mcp-ts@4.6.1|raw-body@3.0.2",
@@ -5870,7 +5870,7 @@
       ]
     },
     {
-      "ref": "garmin-mcp-ts@4.6.1|hono@4.13.18"
+      "ref": "garmin-mcp-ts@4.6.1|hono@5.0.6"
     },
     {
       "ref": "garmin-mcp-ts@4.6.1|http-errors@2.0.1",
